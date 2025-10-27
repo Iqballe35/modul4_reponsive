@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ball Web | Website Responsif</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header & Navigasi -->
+  <header>
+    <div class="container">
+      <h1 class="logo">Ball<span>Web</span></h1>
+
+      <!-- Tombol Hamburger -->
+      <div class="menu-toggle" id="menu-toggle">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <nav id="navbar">
+        <ul class="nav-links">
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#artikel">Artikel</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Selamat Datang di <span>Ball Web</span></h2>
+      <p>Belajar membangun website modern dengan HTML, CSS, dan JavaScript secara mudah dan menyenangkan.</p>
+      <button id="btn-learn">Pelajari Sekarang</button>
+    </div>
+  </section>
+
+  <!-- Artikel -->
+  <section id="artikel" class="content" data-aos="fade-down">
+    <h2>Artikel Utama</h2>
+    <p>
+      HTML adalah struktur dasar dari setiap halaman web. CSS berfungsi mempercantik tampilan halaman,
+      sedangkan JavaScript menambahkan interaktivitas agar website menjadi hidup dan dinamis.
+    </p>
+    <p>
+      Dalam dunia modern, menguasai ketiga teknologi ini sangat penting bagi siapa pun yang ingin menjadi web developer profesional.
+      Dengan desain responsif, website dapat diakses dari berbagai perangkat dengan tampilan tetap menarik.
+    </p>
+  </section>
+
+  <!-- Form Kontak -->
+  <section id="kontak" class="form-section" data-aos="flip-up">
+    <h2>Hubungi Kami</h2>
+    <form id="contactForm">
+      <label for="email">Alamat Email:</label>
+      <input type="email" id="email" placeholder="Masukkan email Anda" />
+
+      <label for="pesan">Komentar atau Pesan:</label>
+      <textarea id="pesan" placeholder="Tulis pesan Anda di sini..." rows="5"></textarea>
+
+      <button type="submit">Kirim</button>
+      <p id="notifikasi"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 <strong>Ball Web</strong> — Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script src="java.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>

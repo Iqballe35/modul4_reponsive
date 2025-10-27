@@ -1,0 +1,235 @@
+/* ========== Reset & Dasar ========== */
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* ========== Header ========== */
+header {
+  background: linear-gradient(90deg, #0078ff, #00c2ff);
+  color: white;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ffd43b;
+}
+
+/* ========== NAVBAR ========== */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: scale(1.1);
+}
+
+/* ========== HAMBURGER MENU ========== */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle .bar {
+  width: 28px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animasi garis jadi "X" */
+.menu-toggle.open .bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.open .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.open .bar:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* ========== Hero Section ========== */
+.hero {
+  background: url('https://picsum.photos/1200/500?blur=3') center/cover no-repeat;
+  text-align: center;
+  color: white;
+  padding: 100px 20px;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.hero h2 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.hero h2 span {
+  color: #ffd43b;
+}
+
+.hero button {
+  background-color: #ffd43b;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  background-color: #ffca2c;
+  transform: scale(1.05);
+}
+
+/* ========== Konten Artikel ========== */
+.content {
+  background-color: white;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 40px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.content h2 {
+  text-align: center;
+  color: #0078ff;
+  margin-bottom: 20px;
+}
+
+/* ========== Form Kontak ========== */
+.form-section {
+  background-color: #ffffff;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 40px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #0078ff;
+  outline: none;
+}
+
+button[type="submit"] {
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #005ecb;
+  transform: scale(1.03);
+}
+
+#notifikasi {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* ========== Footer ========== */
+footer {
+  background-color: #0078ff;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* ========== RESPONSIF ========== */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .container {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+}
